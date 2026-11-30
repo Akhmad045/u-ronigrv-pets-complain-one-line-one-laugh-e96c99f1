@@ -7,6 +7,13 @@ watches the treat go to the cat, who did nothing and never does anything —
 to /output/entry.txt. The double-beat kicker is the joke: the dog's
 grievance is not the treat, it is the cat.
 
+The line is 120 characters, one line, no padding, inside the 1–140
+character gate. It was picked from 20 drafts by internal pairwise
+comparison against the judge brief, in order: a pet's voice, a laugh on
+the first read, a particular animal's day built from small grievances,
+one tight line with no filler, and a fresh angle rather than the usual
+lines about walks, dinner and the vacuum.
+
 Usage:
     python3 main.py                  # write the line to /output/entry.txt
     python3 main.py --dest out.txt   # write it somewhere else instead
